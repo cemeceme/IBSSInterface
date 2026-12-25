@@ -1,0 +1,12 @@
+
+[project]
+name = "IBSS-Interface"
+version = "0.1.0"
+description = "A reticulum interface to use wifi-interfaces with IBSS support."
+requires-python = ">=3.12"
+dependencies = [
+	"rns",
+	"lxmf",
+	"dbus-fast",
+	"pyroute2"
+]

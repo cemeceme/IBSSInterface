@@ -1,0 +1,7 @@
+*    
+!*/
+
+!.gitignore
+!interfaces/*
+!pyproject.toml
+!README.md
